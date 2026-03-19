@@ -1,0 +1,14 @@
+D:\Back-end\Library Management System\Library Management System\obj\Debug\net9.0\Library Management System.GeneratedMSBuildEditorConfig.editorconfig
+D:\Back-end\Library Management System\Library Management System\obj\Debug\net9.0\Library Management System.AssemblyInfoInputs.cache
+D:\Back-end\Library Management System\Library Management System\obj\Debug\net9.0\Library Management System.AssemblyInfo.cs
+D:\Back-end\Library Management System\Library Management System\obj\Debug\net9.0\Library Management System.csproj.CoreCompileInputs.cache
+D:\Back-end\Library Management System\Library Management System\bin\Debug\net9.0\Library Management System.exe
+D:\Back-end\Library Management System\Library Management System\bin\Debug\net9.0\Library Management System.deps.json
+D:\Back-end\Library Management System\Library Management System\bin\Debug\net9.0\Library Management System.runtimeconfig.json
+D:\Back-end\Library Management System\Library Management System\bin\Debug\net9.0\Library Management System.dll
+D:\Back-end\Library Management System\Library Management System\bin\Debug\net9.0\Library Management System.pdb
+D:\Back-end\Library Management System\Library Management System\obj\Debug\net9.0\Library Management System.dll
+D:\Back-end\Library Management System\Library Management System\obj\Debug\net9.0\refint\Library Management System.dll
+D:\Back-end\Library Management System\Library Management System\obj\Debug\net9.0\Library Management System.pdb
+D:\Back-end\Library Management System\Library Management System\obj\Debug\net9.0\Library Management System.genruntimeconfig.cache
+D:\Back-end\Library Management System\Library Management System\obj\Debug\net9.0\ref\Library Management System.dll
