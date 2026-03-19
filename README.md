@@ -73,25 +73,16 @@ The project is built entirely using **Object-Oriented Programming (OOP)** princi
 ## 📁 Project Structure
 
 ```
-LibraryManagementSystem/
+Library Management System/
 │
-├── Models/
-│   ├── Book.cs
-│   ├── Member.cs          # Abstract class
-│   ├── StudentMember.cs
-│   ├── TeacherMember.cs
-│   └── Transaction.cs
-│
-├── Interfaces/
-│   └── IFineCalculator.cs
-│
-├── Services/
-│   └── Library.cs
-│
-└── Program.cs             # Entry point & console menu
-```
-
----
+├── Book.cs                  # Book model with properties and Display() method
+├── IFineCalculator.cs       # Interface for fine calculation
+├── Library.cs               # Core library logic and management
+├── Member.cs                # Abstract base class for members
+├── StudentMember.cs         # Derived class (max 3 books)
+├── TeacherMember.cs         # Derived class (max 5 books)
+├── Transaction.cs           # Transaction model with Borrow/Return enum
+└── Program.cs               # Entry point & console menu
 
 ## ▶️ How to Run the Project
 
